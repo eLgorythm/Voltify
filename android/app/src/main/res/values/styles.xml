@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Voltify" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Anda bisa menambahkan kustomisasi warna status bar di sini jika diperlukan -->
+    </style>
+</resources>
